@@ -4,7 +4,7 @@ Once you have finished tracking using a combination of automatic and manual trac
 
 2) Select "Reprojection Error" from the Plot type drop-down menu, and select a point from the Marker drop-down menu:
 
-![Screen Shot 2018-06-22 at 2.14.52 PM.png](https://bitbucket.org/repo/gp475z/images/1218597908-Screen%20Shot%202018-06-22%20at%202.14.52%20PM.png)
+![image](https://github.com/user-attachments/assets/e9dde977-057d-4e03-aadf-5a7680b419de)
 
 3) Identify frames with unusually high reprojection errors in the plot.
 
@@ -16,7 +16,7 @@ Thresholds for acceptable reprojection errors will vary from point to point, but
 
 6) Use the arrow keys or click in the timeline to a frame with an acceptable error and open the Detailed View (View -> Detailed View), then advance to the high error frame.
 
-![Screen Shot 2018-06-22 at 2.37.34 PM.png](https://bitbucket.org/repo/gp475z/images/328933990-Screen%20Shot%202018-06-22%20at%202.37.34%20PM.png)
+![image](https://github.com/user-attachments/assets/478744ff-c29e-42d4-86a1-4e9eefd8ce47)
 
 In this example, the reprojection error of marker 1 increases starting around frame 259, when marker 1 passes very close to another marker in Camera 2.
 
@@ -24,7 +24,7 @@ In this example, the reprojection error of marker 1 increases starting around fr
 
 8) Press the `2` key to track a frame forward and see if automatic tracking is working again. If not, continue correcting and refining for any frames with high reprojection errors until they are all reduced.
 
-![Screen Shot 2018-06-22 at 2.52.55 PM.png](https://bitbucket.org/repo/gp475z/images/3539305675-Screen%20Shot%202018-06-22%20at%202.52.55%20PM.png)
+![image](https://github.com/user-attachments/assets/d92c4219-e8c6-4062-b9a8-2bdb9dd8bfdd)
 
 # Keyboard Shortcuts
 
