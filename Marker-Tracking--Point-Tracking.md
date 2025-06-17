@@ -10,15 +10,15 @@ To track a single point:
 
 2) A blue epipolar (3D projection) line will appear in the opposite camera view:
 
-![Screen Shot 2018-06-22 at 10.44.09 AM.png](https://bitbucket.org/repo/gp475z/images/1962758289-Screen%20Shot%202018-06-22%20at%2010.44.09%20AM.png)
+![image](https://github.com/user-attachments/assets/669f20c3-7dd9-4e20-94d3-09eaad8b06c6)
 
 This line should go through the same point in the other camera view. Left-click on this point so that the point is identified in both camera views:
 
-![Screen Shot 2018-06-22 at 10.47.16 AM.png](https://bitbucket.org/repo/gp475z/images/3509145805-Screen%20Shot%202018-06-22%20at%2010.47.16%20AM.png)
+![image](https://github.com/user-attachments/assets/0b6009da-1540-4d1e-b660-066f8369f994)
 
 3) In the point-tracking toolbox, click on one of the forward arrows under the 'single' section to track this point forward a few frames. Hit `esc` to stop tracking.
 
-![Screen Shot 2018-06-22 at 11.05.10 AM.png](https://bitbucket.org/repo/gp475z/images/1197212856-Screen%20Shot%202018-06-22%20at%2011.05.10%20AM.png)
+![image](https://github.com/user-attachments/assets/5c4b4913-5ab9-4fd0-ac50-8985954b9c20)
 
 
 To track multiple sets of points:
