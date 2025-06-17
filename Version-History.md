@@ -1,3 +1,13 @@
+### 2.1.3p (21/04/2025) MacOS Only ###
+
+* Temporary fix for file-picker windows not displaying on MacOS 15.4 and higher
+* Compiled for Apple Silicon only. (Does now run faster on Apple silicon macs, but won't run on intel-based macs)
+
+
+### 2.1.0 (23/10/2025) ###
+* ?
+
+
 ### 2.0.0 (10/?/2020) ###
 
 * fixes #214 : Added an option in the settings which filters 3d points instead of transformations. This however ignores all advanced features for computation of transformation for filtered transformations.
