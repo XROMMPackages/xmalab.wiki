@@ -6,8 +6,8 @@ If you do not have a Reference Points file (.ref), download a Lego cube referenc
 
 Check the Manual Mode checkbox:
 
-![Manual Calibration Button.png](https://bitbucket.org/repo/gp475z/images/902094720-Manual%20Calibration%20Button.png)
-![Manual Mode dialog.png](https://bitbucket.org/repo/gp475z/images/1251773953-Manual%20Mode%20dialog.png)
+![image](https://github.com/user-attachments/assets/70ef7dff-d4a0-4436-a6aa-a1fe4446acce)
+![image](https://github.com/user-attachments/assets/eef5581f-41d2-45be-b446-9d3b8e34f430)
 
 Select the radio button corresponding to a point and then click the center of the point in the image (may be a marker or the corner within a checkerboard). You must be able to identify about nine markers listed in your framespec file. The nine markers should be widely spread around the object--not just on one plane. Then press compute calibration. This is just the initial calibration to identify the rest of the points. Next step is to add all the available points to your calibration.
 
