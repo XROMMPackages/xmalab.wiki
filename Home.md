@@ -12,7 +12,7 @@ see [xromm wiki](https://gitbook.brown.edu/xromm) for a list of other XROMM soft
     * [Without Calibration](https://github.com/XROMMPackages/xmalab/wiki/New%20Dataset%20without%20Calibration)
     * [With Calibration from another program](https://github.com/XROMMPackages/xmalab/wiki/New%20Dataset%20with%20calibration%20from%20another%20program)
 * **Undistortion**
-    * [Undistortion of Fluoroscope Distortion (X-ray images)](https://github.com/XROMMPackages/xmalab/wiki/Cor11rect%20for%20Fluoroscope%20Distortion%20(X-ray%20images))
+    * [Undistortion of Fluoroscope Distortion (X-ray images)](https://github.com/XROMMPackages/xmalab/wiki/Correct%20for%20Fluoroscope%20Distortion%20(X-ray%20images))
     * [Undistortion of Standard (light) Cameras](https://github.com/XROMMPackages/xmalab/wiki/Undistortion%20of%20Standard%20(light)%20Cameras)
 * **Calibration**
     * [Camera Calibration with a Calibration Object](https://github.com/XROMMPackages/xmalab/wiki/X-ray%20Camera%20Calibration)
