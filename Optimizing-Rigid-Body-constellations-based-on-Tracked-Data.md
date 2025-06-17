@@ -4,8 +4,8 @@ To encounter this problem XMALab can recompute Rigid Body constellations based o
 
 To use the feature go to the rigid body dialog and click the checkbox "optimized from tracked". If you want to later update the constellation with more data click "Update optimized". The new coordinates can also be exported when clicking "Export References". 
 
-![optimized.png](https://bitbucket.org/repo/gp475z/images/631838059-optimized.png)
+![image](https://github.com/user-attachments/assets/701b226a-9c23-43d5-bbd8-c99a5db7f7b3)
 
 Once the Rigid Body constellation is optimized a small plus sign will appear in the pointslist
 
-![optimize2d.png](https://bitbucket.org/repo/gp475z/images/2797365797-optimize2d.png)
+![image](https://github.com/user-attachments/assets/9bdd515b-a2a4-48e1-a7a0-a6bf9032787b)
