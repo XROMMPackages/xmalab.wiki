@@ -4,7 +4,7 @@ Automatic and manual marker tracking instructions can be found under "Marker Tra
 
 The default detection method for markers in XMALab works well for small, spherical Xray markers that are only a few pixels in diameter. To change the detection method, either go to View –> Detection Settings or click on the gear next to a marker in the Points window:
 
-![Screen Shot 2018-06-22 at 3.52.10 PM.png](https://bitbucket.org/repo/gp475z/images/115928038-Screen%20Shot%202018-06-22%20at%203.52.10%20PM.png)
+![image](https://github.com/user-attachments/assets/5b0f2fc7-8377-4bdc-8614-4a339f51462f)
 
 To change the detection method, choose from the options in the Detection method drop-down menu:
 
