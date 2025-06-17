@@ -6,4 +6,4 @@ To mark a sequence not to be tracked:
 2) `Ctrl + U` to mark the sequence as untrackable
 
 Confirm the dialog that pops up; this will delete the data for the marker and set these frames as untrackable for that marker:
-![XMALab_untrackable.png](https://bitbucket.org/repo/gp475z/images/1526458857-XMALab_untrackable.png)
+![image](https://github.com/user-attachments/assets/e0b870c6-2d56-4297-ba8d-d33499d06288)
