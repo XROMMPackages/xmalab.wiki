@@ -1,4 +1,4 @@
-#### [Download](https://bitbucket.org/xromm/xmalab) and install XMALab
+#### [Download](https://github.com/XROMMPackages/xmalab/releases) and install XMALab
 #### Open XMALab: Mac OS may require you to right-click on the app to open first time (to override security)
 You can set XMALab as the default application for opening .xma files. 
 
