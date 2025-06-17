@@ -6,10 +6,10 @@ First, create Rigid Bodies:
   You can also add points to rigid bodies later when you right-click on them and select 'Add selected to Rigid Body' which gives you a pop-up window to select the Rigid Body you need.  
   - Repeat until all the bones have one rigid body. You will now see that the points are grouped together per rigid body.
 
-![RB1.png](https://bitbucket.org/repo/gp475z/images/3055199877-RB1.png)
+![image](https://github.com/user-attachments/assets/4bd3a67c-2c31-4aa0-859a-9634c14f1ea1)
 
 Next, you need to get "CT marker coordinates" for setting the rigid bodies. This is explained on the *vAv2* and
-*CTex* Maya shelftool pages, See [XROMM Maya Tools Shelf Overview](https://bitbucket.org/xromm/xromm_mayatools/wiki/Home).   
+*CTex* Maya shelftool pages, See [XROMM Maya Tools Shelf Overview](https://github.com/XROMMPackages/xromm_mayatools/wiki).   
 
 Then, when you have the CT marker coordinates, you can load them into XMAPortal:  
   - Click on the red cube in the Points window to set the rigid body correspondences from the CT marker .csv files  
@@ -22,9 +22,9 @@ Then, when you have the CT marker coordinates, you can load them into XMAPortal:
 
 Now, you will need to filter the rigid body transformations. For instructions, see *Rigid Bodies: Refinement based on Tracked Data* ([Table of Contents](https://github.com/XROMMPackages/xmalab/wiki/Home))
 
-![RB2.png](https://bitbucket.org/repo/gp475z/images/1953158945-RB2.png)
+![image](https://github.com/user-attachments/assets/02bc2ffe-cf1c-4ae3-a841-95fa9bd2d3a2)
 
-![RB3.png](https://bitbucket.org/repo/gp475z/images/2509323614-RB3.png)
+![image](https://github.com/user-attachments/assets/3e41ec88-fc37-435b-a832-a45ebb62a0a7)
 
 You can also select 3D World View from the View Menu to see your rigid bodies.
-![RB4.png](https://bitbucket.org/repo/gp475z/images/2485055063-RB4.png)
+![image](https://github.com/user-attachments/assets/5dcc09e5-71a7-4dde-941c-34d16032868f)
