@@ -10,4 +10,4 @@ The refinement may cause the reprojection error to increase for a few frames, an
 
 Aim for mean reprojection errors that are less than 0.2 pixels for all points. The mean is shown at bottom of the plot window.
 
-![12-red.png](https://bitbucket.org/repo/gp475z/images/184868875-12-red.png)
+![image](https://github.com/user-attachments/assets/1e5c38c7-adae-4e8d-bea7-b94f95d93e7d)
