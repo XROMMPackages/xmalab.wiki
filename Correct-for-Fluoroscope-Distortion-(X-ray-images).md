@@ -8,11 +8,11 @@
 
 #### XMALab opens to the grid images in the Undistortion workspace. Click compute undistortion button. 
 
-![Screen Shot 2016-02-04 at 11.00.26 AM.png](https://bitbucket.org/repo/gp475z/images/209747421-Screen%20Shot%202016-02-04%20at%2011.00.26%20AM.png)
+![image](https://github.com/user-attachments/assets/c30aaaa6-1e31-417e-b22b-ca1e54e8eae8)
 
 #### The undistorted grid images will be displayed. If they look satisfactory, move on to the Calibration workspace. If not satisfactory, there are some tools to modify the result: 
 * If the whole grid did not fill with detected circles, then it may be necessary to change mouseclick mode to "set center" and try different locations for the starting point for the fill algorithm.
 * If the edges look bad, it may be necessary to remove some partial circles from the edges. This can be done manually by changing the mouseclick mode to "toggle outlier" and manually clicking partial circles to remove them from the calculation (detected point turns red) and click recompute undistortion button.
 * The remove outlier at border button provides an automatic way to remove a lot of points around the edges. Use this feature carefully because it is almost always better to have more rather than less points for these computations.
 
-![Screen Shot 2016-02-04 at 11.01.10 AM.png](https://bitbucket.org/repo/gp475z/images/1681749984-Screen%20Shot%202016-02-04%20at%2011.01.10%20AM.png)
+![image](https://github.com/user-attachments/assets/b1d78220-d8b1-48ab-808d-f852d07f8210)
