@@ -6,17 +6,17 @@ There are three XMALab workspaces: Undistortion,  Calibration, and  Marker Track
 
 The toolbox window always remains open, but its options are different in each workspace. There are also other windows that can be opened within each workspace, and these windows are described in the next section of this page. 
 
-![Screen Shot 2016-01-31 at 5.58.03 AM.jpg](https://bitbucket.org/repo/gp475z/images/966356589-Screen%20Shot%202016-01-31%20at%205.58.03%20AM.jpg)
-![Screen Shot 2016-01-31 at 5.59.23 AM.jpg](https://bitbucket.org/repo/gp475z/images/1120481362-Screen%20Shot%202016-01-31%20at%205.59.23%20AM.jpg)
-![Screen Shot 2016-01-31 at 5.40.49 AM.jpg](https://bitbucket.org/repo/gp475z/images/449138569-Screen%20Shot%202016-01-31%20at%205.40.49%20AM.jpg)
+![image](https://github.com/user-attachments/assets/06590e94-113e-4536-bf15-c9a29ace60b9)
+![image](https://github.com/user-attachments/assets/bea31562-138b-43b0-9cf7-262c80b950c1)
+![image](https://github.com/user-attachments/assets/2c509a06-acd5-4232-968a-620d50dba75d)
 
 A "View" dropdown menu is in the top right of the workspace. This menu allows you to change how the two camera views are arranged on your screen. To only view one camera at a time, click the cogwheel to the right of the view dropdown menu and select which camera you want to display. If you are only interested in one of the cameras, hiding the other one speeds up processing because tracking or marker refinement will only be performed in the visible camera.
 
-![Screen Shot 2018-06-22 at 2.23.44 PM.png](https://bitbucket.org/repo/gp475z/images/2243090124-Screen%20Shot%202018-06-22%20at%202.23.44%20PM.png)
+![image](https://github.com/user-attachments/assets/71c4d398-b537-4ac9-85ed-b3d44686f168)
 
 Each camera has an info box that can be opened up. The type of information that it contains is different for each workspace. In the Undistortion and Calibration workspaces, it shows information about undistortion and calibration quality. In the Marker Tracking workspace, the scale and bias sliding bars can be used to improve visibility of the markers, and if you have imported bone models, they can be made transparent.
 
-![Screen Shot 2018-06-22 at 5.21.00 PM.png](https://bitbucket.org/repo/gp475z/images/1122319509-Screen%20Shot%202018-06-22%20at%205.21.00%20PM.png)
+![image](https://github.com/user-attachments/assets/b30fb5ba-1780-49ce-a371-1a04bfaee611)
 
 While in the Marker Tracking workspace, another dropdown menu, "Trial," is available. The "+" box allows you to add a new trial to the .xma file. The cogwheel allows you to edit the trial settings and change the trial data (i.e. the trial name and the image files). 
 
@@ -25,7 +25,7 @@ While in the Marker Tracking workspace, another dropdown menu, "Trial," is avail
 Use the View menu (at the very top of your screen) to open and close windows. The windows can be rearranged by dragging them to dock and undock them. They can also be stacked on each other. 
 Most windows can only be accessed in the Marker Tracking workspace.
 
-![Screen Shot 2018-06-22 at 2.31.57 PM copy.png](https://bitbucket.org/repo/gp475z/images/1834496620-Screen%20Shot%202018-06-22%20at%202.31.57%20PM%20copy.png)
+![image](https://github.com/user-attachments/assets/f926567e-b370-4a34-bf1b-9c9645ffe2c0)
 
 Here are short summaries of each window. 
 
