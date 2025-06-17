@@ -1,4 +1,4 @@
-![PB9.PNG](https://bitbucket.org/repo/gp475z/images/1895605418-PB9.PNG)
+![image](https://github.com/user-attachments/assets/4a5d35ae-23a8-4572-9794-d8805e291f5b)
 
 ### Correspondances   
 This part tells you which point from the Point window corresponds to which imported CT marker. If these are switched up, you can adjust the number of the point. 
