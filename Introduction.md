@@ -12,4 +12,4 @@ XMALab development was supported by the US National Science Foundation through a
 
 ### Join the [XMALab Google Group](https://groups.google.com/a/brown.edu/forum/?hl=en#!forum/xmalab) to be notified of future releases and pose questions to the group.
 
-![Screen Shot 2016-01-29 at 5.34.03 AM.jpg](https://bitbucket.org/repo/gp475z/images/1317131435-Screen%20Shot%202016-01-29%20at%205.34.03%20AM.jpg)
+![image](https://github.com/user-attachments/assets/e8a78526-9ab3-40f8-8e6a-3b4cad80f7ef)
