@@ -9,7 +9,7 @@
 note: original video file formats (.avi, .cine, etc.) can also be exported as .xmatrial, but the *.jpg image sequence* format is recommended for XMA Lab. The _MA Portals save all original video files uploaded, and also convert all videos to *.jpg image sequence* for faster download and faster marker tracking in XMA Lab.
 
 ## Export Calibration Images to .xma file
-![Screen Shot 2016-02-02 at 9.34.04 AM.png](https://bitbucket.org/repo/gp475z/images/1252754067-Screen%20Shot%202016-02-02%20at%209.34.04%20AM.png)
+![image](https://github.com/user-attachments/assets/4d89cc3f-da5b-418c-843f-65269da4488b)
 
 ## Export JPG image sequences for all videos to .xmatrial file
-![Screen Shot 2016-02-02 at 9.36.28 AM.png](https://bitbucket.org/repo/gp475z/images/900941430-Screen%20Shot%202016-02-02%20at%209.36.28%20AM.png)
+![image](https://github.com/user-attachments/assets/0b247811-888b-4214-bb8f-0ff9891f05a2)
