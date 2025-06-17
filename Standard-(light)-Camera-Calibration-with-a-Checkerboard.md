@@ -4,34 +4,34 @@
 
 * Load in your set of images or movies (shift-select to select a set of images and load them all at once)
 
-![Screen Shot 2017-01-21 at 11.50.23 AM.png](https://bitbucket.org/repo/gp475z/images/1601774724-Screen%20Shot%202017-01-21%20at%2011.50.23%20AM.png)
+![image](https://github.com/user-attachments/assets/24e6f458-2a0f-4ddd-857e-a6b70be63728)
 
 
 
 * The Nb (number) of squares horizontal or vertical is the number of black/white intersections (so n-1 number of squares)
 * The Square size is in centimeters, e.g. for square size 5 mm enter 0.5, and for square size 4.2 cm enter 4.2. All XMALab data will be output in cm and will have to be converted to mm, if desired.
 
-![Screen Shot 2017-01-21 at 11.01.08 AM.png](https://bitbucket.org/repo/gp475z/images/2891223322-Screen%20Shot%202017-01-21%20at%2011.01.08%20AM.png)
+![image](https://github.com/user-attachments/assets/f1b743b1-cf00-4c91-a5ba-5d2f22303dcc)
 
 * First click on the upper left *interior* intersection
 
-![Screen Shot 2017-01-21 at 11.34.37 AM.png](https://bitbucket.org/repo/gp475z/images/2029982630-Screen%20Shot%202017-01-21%20at%2011.34.37%20AM.png)
+![image](https://github.com/user-attachments/assets/456d86c1-1981-4972-a692-f43882adc832)
 
 * If the intersections of the squares are not detected automatically, an option to click the 4 interior corners will come up. Start upper left and go *Clockwise*
 
-![Screen Shot 2017-01-21 at 11.35.19 AM.png](https://bitbucket.org/repo/gp475z/images/3525438531-Screen%20Shot%202017-01-21%20at%2011.35.19%20AM.png)
+![image](https://github.com/user-attachments/assets/99522e56-5361-4611-ae77-b701d2ae06b0)
 
 * Once you have at least two images with points detected for a camera, the calibration computes automatically. You do not have to press the Compute Calibration button (as of July 2018, that button can cause crashes). 
 
 * Once you have at least two images per camera marked, you can modify the calibration. Open the “info window” (press the blue icon with i for info). Double click points to exclude them. In the example below, number 43 was excluded because the intersection was unclear. Use Command or Control+click to add _or move_ a point. Then click recompute calibration. 
 
-![Check small.png](https://bitbucket.org/repo/gp475z/images/590386855-Check%20small.png)
+![image](https://github.com/user-attachments/assets/282c8162-5847-4c93-89c0-f785e68eab00)
 
 * Once at least 10 images per camera are marked (more, better), click optimize camera setup. Use at least 100,000 iterations but it is even recommended to use much more. This is required as 1 frame of the checkerboard calibration does not have as much information as a 3D calibration object and errors have a stronger impact on the final setup. The optimizations add up so you can run 10,000 iterations multiple times and stop if the results are sufficient and do not change anymore.
 
 *Check the 3D World Views to make sure the camera positions make sense. 
 
-![Screen Shot 2017-01-21 at 11.48.46 AM.png](https://bitbucket.org/repo/gp475z/images/2537901148-Screen%20Shot%202017-01-21%20at%2011.48.46%20AM.png)
+![image](https://github.com/user-attachments/assets/9f10c0a7-589a-447d-accb-4dfd10c60b0a)
 
 
 # Hints, Recommendations and additional info#
