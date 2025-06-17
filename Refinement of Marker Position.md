@@ -1,4 +1,4 @@
-After manually correcting the main tracking errors (see Correct Tracking Errors in the [Table of Contents](https://bitbucket.org/xromm/xmalab/wiki/Home)), you can refine the centers of the marker positions using a polynomial fit. This should be done for round markers, but not for conical markers.
+After manually correcting the main tracking errors (see Correct Tracking Errors in the [Table of Contents](https://github.com/XROMMPackages/xmalab/wiki/Home)), you can refine the centers of the marker positions using a polynomial fit. This should be done for round markers, but not for conical markers.
 
 It is best to save your dataset first. Refining by polynomial fit cannot be undone, and while it usually makes the data better, it doesn't always help. Save your file, and then save a second version and add polyfit to the filename, so that you can compare the versions afterward. 
 

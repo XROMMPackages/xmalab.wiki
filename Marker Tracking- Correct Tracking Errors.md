@@ -1,4 +1,4 @@
-Once you have finished tracking using a combination of automatic and manual tracking (see "Marker Tracking: Point Tracking" in the [Table of Contents](https://bitbucket.org/xromm/xmalab/wiki/Home)), points should be checked for high reprojection errors:
+Once you have finished tracking using a combination of automatic and manual tracking (see "Marker Tracking: Point Tracking" in the [Table of Contents](https://github.com/XROMMPackages/xmalab/wiki/Home)), points should be checked for high reprojection errors:
 
 1) Select the Plot window (View -> Plot if not already open).
 
@@ -43,4 +43,4 @@ For a full list of available keyboard shortcuts in XMALab, go to View -> Help.
 
 # Quality Control
 
-After manually correcting frames with high reprojection errors, performing a polynomial fit on each point should help to further reduce errors/noise within the tracked points. See "Quality Control: Refinement of Marker Position" in the [Table of Contents](https://bitbucket.org/xromm/xmalab/wiki/Home).
+After manually correcting frames with high reprojection errors, performing a polynomial fit on each point should help to further reduce errors/noise within the tracked points. See "Quality Control: Refinement of Marker Position" in the [Table of Contents](https://github.com/XROMMPackages/xmalab/wiki/Home).

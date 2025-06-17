@@ -1,8 +1,8 @@
 # Automatic Point Tracking
 
-Once you have initialized a set of points (see "Marker Tracking: Create or Import Points (Markers)" in the [Table of Contents](https://bitbucket.org/xromm/xmalab/wiki/Home)) for a trial, XMALab can mostly track these points automatically. You can perform automatic tracking with one point at a time, a subset of points, or all of the points in the trial simultaneously. 
+Once you have initialized a set of points (see "Marker Tracking: Create or Import Points (Markers)" in the [Table of Contents](https://github.com/XROMMPackages/xmalab/wiki/Home)) for a trial, XMALab can mostly track these points automatically. You can perform automatic tracking with one point at a time, a subset of points, or all of the points in the trial simultaneously. 
 
-XMALab defaults to tracking black spherical X-ray markers. If your videos are using a different kind of marker, see "Marker Tracking: Marker Settings" in the [Table of Contents](https://bitbucket.org/xromm/xmalab/wiki/Home) before tracking.
+XMALab defaults to tracking black spherical X-ray markers. If your videos are using a different kind of marker, see "Marker Tracking: Marker Settings" in the [Table of Contents](https://github.com/XROMMPackages/xmalab/wiki/Home) before tracking.
 
 To track a single point:
 
@@ -35,7 +35,7 @@ Note that you don't need to have the point identified in both camera views for a
 
 # Manual Point Tracking
 
-Automatic tracking will stop if the reprojection error for a point gets too high. This usually happens when the marker is not easily detected automatically, such as when two markers overlap, the marker is in a dark part of the image, or the marker is obscured by a dense part of the study organism. In some cases, you can fix this by changing the detection settings (see "Advanced: Tuning Marker Detection Settings" in the [Table of Contents](https://bitbucket.org/xromm/xmalab/wiki/Home)). More often, you will have to manually track the point across the frames for which automatic tracking failed.
+Automatic tracking will stop if the reprojection error for a point gets too high. This usually happens when the marker is not easily detected automatically, such as when two markers overlap, the marker is in a dark part of the image, or the marker is obscured by a dense part of the study organism. In some cases, you can fix this by changing the detection settings (see "Advanced: Tuning Marker Detection Settings" in the [Table of Contents](https://github.com/XROMMPackages/xmalab/wiki/Home)). More often, you will have to manually track the point across the frames for which automatic tracking failed.
 
 Manual tracking can be done in the main camera view or the Detailed View window (View -> Detailed View), which gives you a better view of the tracked point and allows you to reassign the location of an automatically tracked point in one or both cameras.
 
@@ -64,5 +64,5 @@ Ideally, XMALab will be able to track all of your points automatically throughou
 
 In some cases, this can be fixed by manually re-identifying or moving points in a frame, which will get automatic tracking back on track. Often, fixing tracking issues requires either changing the detection settings for automatic tracking, or manually tracking a point for part of the video. Even if XMALab successfully tracks a point throughout the whole video, you should still check the reprojection errors and marker-to-marker distances to make sure it tracked the same point the whole time!
 
-* To change automatic tracking settings, see "Marker Tracking: Marker Settings" in the [Table of Contents](https://bitbucket.org/xromm/xmalab/wiki/Home)
-* For quality control of automatically tracked points, see "Marker Tracking: Correct Tracking Errors" and "Quality Control: Working with the Plotwindow" in the [Table of Contents](https://bitbucket.org/xromm/xmalab/wiki/Home)
+* To change automatic tracking settings, see "Marker Tracking: Marker Settings" in the [Table of Contents](https://github.com/XROMMPackages/xmalab/wiki/Home)
+* For quality control of automatically tracked points, see "Marker Tracking: Correct Tracking Errors" and "Quality Control: Working with the Plotwindow" in the [Table of Contents](https://github.com/XROMMPackages/xmalab/wiki/Home)

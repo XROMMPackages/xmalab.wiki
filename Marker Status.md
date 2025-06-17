@@ -17,4 +17,4 @@ In addition you can plot the status also in the Plotwindow when you click the ch
 
 The order of the marker status also corresponds to a hierarchy of how marked points are treated during tracking.  
 Manually tracked points are given highest priority, followed by points set in the main window. During automatic tracking, these two types are never overwritten as they are considered more accurate. 
-When refining center of points with polynomial fit (see "Quality Control: Refinement of Marker Position" in the [Table of Contents](https://bitbucket.org/xromm/xmalab/wiki/Home)), the status will be elevated to its 'optimized' status.
+When refining center of points with polynomial fit (see "Quality Control: Refinement of Marker Position" in the [Table of Contents](https://github.com/XROMMPackages/xmalab/wiki/Home)), the status will be elevated to its 'optimized' status.

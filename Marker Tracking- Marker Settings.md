@@ -1,4 +1,4 @@
-Automatic and manual marker tracking instructions can be found under "Marker Tracking: Point Tracking" in the [Table of Contents](https://bitbucket.org/xromm/xmalab/wiki/Home). If your videos have markers other than spherical X-ray markers or if automatic tracking is consistently failing, you'll need to change the detection method or marker settings.
+Automatic and manual marker tracking instructions can be found under "Marker Tracking: Point Tracking" in the [Table of Contents](https://github.com/XROMMPackages/xmalab/wiki/Home). If your videos have markers other than spherical X-ray markers or if automatic tracking is consistently failing, you'll need to change the detection method or marker settings.
 
 # Detection Method
 
@@ -25,6 +25,6 @@ In addition to object detection, XMALab tracks markers by predicting their locat
 
 # Other Options
 
-If you are still having major issues with automatic point tracking after changing these settings, see the "Advanced Features: Tuning Marker Detection Settings" page in the [Table of Contents](https://bitbucket.org/xromm/xmalab/wiki/Home).
+If you are still having major issues with automatic point tracking after changing these settings, see the "Advanced Features: Tuning Marker Detection Settings" page in the [Table of Contents](https://github.com/XROMMPackages/xmalab/wiki/Home).
 
 **NOTE**: The other option in the Marker dialogue box, "Threshold offset in percent", should not be changed without reading about it in the "Advanced Features: Tuning Marker Detection Settings" page or in the [2016 XMALab paper](http://jeb.biologists.org/content/early/2016/09/21/jeb.145383).

@@ -20,7 +20,7 @@ Then, when you have the CT marker coordinates, you can load them into XMAPortal:
   - Make sure 'Rigid Body Constellations' is selected from the Display Options menu  
   - Repeat until all rigid bodies are done, you should see colored lines connecting the points of all of your rigid bodies.
 
-Now, you will need to filter the rigid body transformations. For instructions, see *Rigid Bodies: Refinement based on Tracked Data* ([Table of Contents](https://bitbucket.org/xromm/xmalab/wiki/Home))
+Now, you will need to filter the rigid body transformations. For instructions, see *Rigid Bodies: Refinement based on Tracked Data* ([Table of Contents](https://github.com/XROMMPackages/xmalab/wiki/Home))
 
 ![RB2.png](https://bitbucket.org/repo/gp475z/images/1953158945-RB2.png)
 
