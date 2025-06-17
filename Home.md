@@ -22,18 +22,18 @@ see [xromm wiki](https://gitbook.brown.edu/xromm) for a list of other XROMM soft
     * [Create a Trial from local data](https://github.com/XROMMPackages/xmalab/wiki/Marker%20Tracking--Create%20Trial%20and%20Load%20Trial%20Images)
     * [Create Trial from data on the XMAPortal](https://github.com/XROMMPackages/xmalab/wiki/Marker%20Tracking--Create%20Trial%20and%20Load%20Trial%20Images)
     * [Create or Import Points (Markers)](https://github.com/XROMMPackages/xmalab/wiki/Marker%20Tracking--Create%20or%20Import%20Points)
-    * [Point Tracking](https://github.com/XROMMPackages/xmalab/wiki/Marker%20Tracking:%20Point%20Tracking)
-    * [Correct Tracking Errors](https://github.com/XROMMPackages/xmalab/wiki/Marker%20Tracking:%20Correct%20Tracking%20Errors)
+    * [Point Tracking](https://github.com/XROMMPackages/xmalab/wiki/Marker%20Tracking-%20Point%20Tracking)
+    * [Correct Tracking Errors](https://github.com/XROMMPackages/xmalab/wiki/Marker%20Tracking-%20Correct%20Tracking%20Errors)
     * [Marker Status](https://github.com/XROMMPackages/xmalab/wiki/Marker%20Status)
-    * [Marker Settings](https://github.com/XROMMPackages/xmalab/wiki/Marker%20Tracking:%20Marker%20Settings)
+    * [Marker Settings](https://github.com/XROMMPackages/xmalab/wiki/Marker%20Tracking-%20Marker%20Settings)
 * **Rigid Bodies** 
-    * [Create or Import Rigid Bodies](https://github.com/XROMMPackages/xmalab/wiki/Rigid%20Bodies:%20Create%20or%20Import%20Rigid%20Bodies)
-    * [Rigid Body Dialog](https://github.com/XROMMPackages/xmalab/wiki/Rigid%20Bodies:%20Settings%20Dialog)
+    * [Create or Import Rigid Bodies](https://github.com/XROMMPackages/xmalab/wiki/Rigid%20Bodies-%20Create%20or%20Import%20Rigid%20Bodies)
+    * [Rigid Body Dialog](https://github.com/XROMMPackages/xmalab/wiki/Rigid%20Bodies-%20Settings%20Dialog)
     * [Render Mesh Models](https://github.com/XROMMPackages/xmalab/wiki/Render%20Mesh%20Models)
 * **Quality Control**
     * Working with the Plotwindow
     * [Refinement of Marker Position](https://github.com/XROMMPackages/xmalab/wiki/Refinement%20of%20Marker%20Position)
-    * [Filtering Rigid Body Transformations](https://github.com/XROMMPackages/xmalab/wiki/Quality%20Control:%20Filtering%20Rigid%20Body%20Transformations)
+    * [Filtering Rigid Body Transformations](https://github.com/XROMMPackages/xmalab/wiki/Quality%20Control-%20Filtering%20Rigid%20Body%20Transformations)
     * [Precision Information](https://github.com/XROMMPackages/xmalab/wiki/Precision%20Information)
 * **Export**
     * [Exporting data for Maya](https://github.com/XROMMPackages/xmalab/wiki/Exporting%20data%20for%20Maya)
