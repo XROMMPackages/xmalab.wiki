@@ -4,6 +4,6 @@ XMALab also supports model based undistortion for standard light cameras. XMALab
 
 Once you enabled the option a small checkbox appears in the calibration toolbox. 
 
-![CameraDistortionModel.jpg](https://bitbucket.org/repo/gp475z/images/125172287-CameraDistortionModel.jpg)    
+![image](https://github.com/user-attachments/assets/44765c7e-dca3-4f9a-a755-d83b453c83c8)
 
 If you click that checkbox, the camera undistortion model is enabled and if you run the calibration again, the model will be updated. After the calibration also make sure to rerun the optimization and check if the undistortion looks correct by changing the image to undistorted in the calibration toolbox.
