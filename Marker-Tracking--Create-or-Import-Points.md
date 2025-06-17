@@ -8,5 +8,5 @@ In the Marker tracking Workspace, there are four ways to generate a list of the 
 
 4) Press the Import button in the bottom right of the Points Window. Select Import CSV to import marker names and CT Coordinates exported from Maya.
 
-![Screen Shot 2016-02-09 at 12.27.41 PM.jpg](https://bitbucket.org/repo/gp475z/images/4021253199-Screen%20Shot%202016-02-09%20at%2012.27.41%20PM.jpg)
+![image](https://github.com/user-attachments/assets/4acbf6d5-ec53-4750-8d2a-ea48f3ab182d)
 
