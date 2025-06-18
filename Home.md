@@ -36,7 +36,7 @@ see [xromm wiki](https://gitbook.brown.edu/xromm) for a list of other XROMM soft
     * [Filtering Rigid Body Transformations](https://github.com/XROMMPackages/xmalab/wiki/Quality%20Control-%20Filtering%20Rigid%20Body%20Transformations)
     * [Precision Information](https://github.com/XROMMPackages/xmalab/wiki/Precision%20Information)
 * **Export**
-    * [Exporting data for Maya](https://github.com/XROMMPackages/xmalab/wiki/Exporting%20data%20for%20Maya)
+    * [Exporting data for Maya or Blender](https://github.com/XROMMPackages/xmalab/wiki/Exporting%20data%20for%20Maya)
     * [Exporting data for other programs](https://github.com/XROMMPackages/xmalab/wiki/Exporting%20data%20for%20other%20programs%20in%20a%20batch)
 * **Troubleshooting**
 
