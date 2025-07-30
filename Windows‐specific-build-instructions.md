@@ -1,6 +1,3 @@
-
-# Windows specific build instructions
-
 Install visual studio tools, and cmake.
 
 Install the following dependencies:
