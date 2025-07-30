@@ -56,6 +56,8 @@ see [xromm wiki](https://gitbook.brown.edu/xromm) for a list of other XROMM soft
 * [Optimizing Rigid Bodies based on Tracked Data](https://github.com/XROMMPackages/xmalab/wiki/Optimizing%20Rigid%20Body%20constellations%20based%20on%20Tracked%20Data)
 * [Using a Virtual Point to Stabilize Rigid Body Movement](https://github.com/XROMMPackages/xmalab/wiki/Using%20a%20Virtual%20Point%20to%20Stabilize%20Rigid%20Body%20Movement)
 
-### [Instructions for Developers](https://github.com/XROMMPackages/xmalab/wiki/Instructions%20for%20developers)
+### [Build instructions for Developers](https://github.com/XROMMPackages/xmalab/wiki/Build-instructions-for-developers-(--v2.2.0))
+
+#### [OLD (<v2.1.3) Instructions for Developers](https://github.com/XROMMPackages/xmalab/wiki/Instructions%20for%20developers)
 
 ### [Version History](https://github.com/XROMMPackages/xmalab/wiki/Version%20History)
