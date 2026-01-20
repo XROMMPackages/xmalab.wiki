@@ -22,7 +22,7 @@ Set:
 
 OpenCV and Qt should be detected automatically. If you encounter problems with OpenCV set the OpenCV_DIR to the folder containing OpenCVConfig.cmake
 
-More detailed instructions are available [for Windows](https://github.com/XROMMPackages/xmalab/wiki/Windows%E2%80%90specific-build-instructions), [MacOS](https://github.com/XROMMPackages/xmalab/wiki/MacOS-(15-Sequoia)-Build-instructions), and [Linux (Fedora)](https://github.com/XROMMPackages/xmalab/wiki/Linux-(Fedora-43)-build-instructions)
+More detailed instructions are available [for Windows](https://github.com/XROMMPackages/xmalab/wiki/Windows%E2%80%90specific-build-instructions), [MacOS](https://github.com/XROMMPackages/xmalab/wiki/MacOS-(15-Sequoia)-Build-instructions), and [Linux (Fedora and Ubuntu](https://github.com/XROMMPackages/xmalab/wiki/Linux-build-instructions)
 
 If you encounter problems compiling XMALAB please contact  [p.l.falkingham@ljmu.ac.uk](mailto://p.l.falkingham@ljmu.ac.uk) for versions after 2.2.0
 
