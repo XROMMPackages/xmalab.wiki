@@ -77,17 +77,15 @@ Absolute mare on MacOS.
 
 Cd to build
 
-`/Users/peterfalkingham/Qt/6.9.3/macos/bin/macdeployqt6 XMALab.app \
-  -verbose=3 \
-  -always-overwrite \
-  -plugins=platforms,imageformats,printsupport,styles \
-  -codesign=-`  (note - change to wherever you installed QT)
+`/Users/<username>/Qt/6.9.3/macos/bin/macdeployqt6 XMALab.app -verbose=3 -always-overwrite`
 
 `codesign --deep --force --verify --verbose --sign - XMALab.app   `  Unless you have an apple developer account in which case there's a better way
 
 ### make the DMG:
 
-`appdmg ../../deployment/MAC/xmalab.json XMALAB_2.2.x.dmg`
+Edit xmalab.json to correct version number
+
+`appdmg ../../deployment/MAC/xmalab.json XMALAB_2.2.x_MacOS_ARM64.dmg`
 
 
 
