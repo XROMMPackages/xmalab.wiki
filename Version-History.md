@@ -1,3 +1,18 @@
+### 2.2.7 (17/03/26) ###
+
+* Fixed issues with duplicate dialogue boxes.
+
+### 2.2.4 (08/01/26) -> 2.2.6 ###
+
+* Minor bug fixes
+
+### 2.2.3 (02/10/25) ###
+
+* Implemented dark mode/light mode
+* Significant speedups on Windows and MacOS
+* Libraries updated from QT 5.15 to QT6
+* Theme updated
+
 ### 2.1.3p (21/04/2025) MacOS Only ###
 
 * Temporary fix for file-picker windows not displaying on MacOS 15.4 and higher
